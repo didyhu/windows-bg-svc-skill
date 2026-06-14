@@ -1,0 +1,27 @@
+{
+  "name": "windows-bg-svc-skill",
+  "version": "1.0.0",
+  "description": "OpenCode skill: run long-running background services on Windows without blocking the agent",
+  "keywords": [
+    "opencode",
+    "agent-skills",
+    "skills",
+    "windows",
+    "powershell",
+    "background-service",
+    "ai-agents"
+  ],
+  "homepage": "https://github.com/<your-username>/windows-bg-svc-skill#readme",
+  "bugs": {
+    "url": "https://github.com/<your-username>/windows-bg-svc-skill/issues"
+  },
+  "license": "MIT",
+  "author": "",
+  "files": [
+    "skills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/<your-username>/windows-bg-svc-skill.git"
+  }
+}
