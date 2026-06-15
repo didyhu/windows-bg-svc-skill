@@ -11,9 +11,9 @@
     "background-service",
     "ai-agents"
   ],
-  "homepage": "https://github.com/<your-username>/windows-bg-svc-skill#readme",
+  "homepage": "https://github.com/didyhu/windows-bg-svc-skill#readme",
   "bugs": {
-    "url": "https://github.com/<your-username>/windows-bg-svc-skill/issues"
+    "url": "https://github.com/didyhu/windows-bg-svc-skill/issues"
   },
   "license": "MIT",
   "author": "",
@@ -22,6 +22,6 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/<your-username>/windows-bg-svc-skill.git"
+    "url": "git+https://github.com/didyhu/windows-bg-svc-skill.git"
   }
 }
